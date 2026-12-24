@@ -7,7 +7,7 @@ math:
 license:
 hidden: false
 comments: true
-draft: true
+draft: false
 ---
 
 一位大企业家、一位商人、一个学生、苏格拉底，机缘巧合之下，一起坐在了同一条船上，在湖上飘着，几人相谈甚欢。
